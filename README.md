@@ -25,4 +25,4 @@
 
 ### Languages
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img src="assets/languages-light.svg" alt="Languages: Zig 22.1%, TypeScript 21.5%, Java 20.1%, JavaScript 7.4%, Rust 7.4%, Lua 6.7%, Swift 6.7%, Other 8.0%" width="100%"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img src="assets/languages-light.svg" alt="Languages: Zig 22.0%, TypeScript 21.4%, Java 20.3%, Rust 7.6%, JavaScript 7.4%, Lua 6.7%, Swift 6.7%, Other 8.0%" width="100%"></picture></p>
